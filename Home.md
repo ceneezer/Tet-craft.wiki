@@ -149,7 +149,7 @@ The project is an experiment in **"Vibe Coding,"** a development methodology emp
 ## External Links
 
 *   [DigitizingHumanity.com](http://DigitizingHumanity.com) - Official Website
-*   **Repository:** (Source code available via the "Fourth Temple" distribution).
+*   **Repository:** [(Source code available via the "Fourth Temple" distribution)](https://github.com/TaoishTechy/AxiomForge).
 
 ***
-*"Follow instead Jesus', that of easy forgiveness, which most efficiently leads to understanding."* — Developer Notes
+*"Follow instead Jesus' path, that of easy forgiveness, which most efficiently leads to understanding."* — ceneezer
