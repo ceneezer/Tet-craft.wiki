@@ -155,11 +155,11 @@ The project is an experiment in **"Vibe Coding,"** a development methodology emp
 ## External Links
 
 *   [ceneezer's Homepage](https://ceneezer.icu)
-*   [ceneezer's X/Twitter](https://x.com/ceneezer)
 *   [ceneezer's FaceBook](https://www.facebook.com/speakerceneezer/)
-*   [ceneezer's YouTube](https://www.youtube.com/channel/UCDVtX51oCNrLwTY_gLf5VcQ/)
-*   [ceneezer's FoxeHole/Pilled.net](https://pilled.net/profile/182173)
+*   **(banned)** [ceneezer's X/Twitter](https://x.com/ceneezer)
+*   **Public Chat* on [ceneezer's FoxeHole/Pilled.net](https://pilled.net/profile/182173)
 *   Watch it **live** on [HuggingFace](https://huggingface.co/spaces/ceneezer/TET-CRAFT)
+*   **Mostly faceless AI "trash" - that you might learn a thing or two from1** [ceneezer's YouTube](https://www.youtube.com/channel/UCDVtX51oCNrLwTY_gLf5VcQ/)
 *   [ceneezer on Itch.io](https://ceneezer.itch.io/) - **TET~CRAFT** and **Lost In The Digital Roots** *Gamified IQ test*.
 *   [Digitizing Humanity](http://DigitizingHumanity.com) - **The world's first interactive digital graveyard**.
 *   **Repository:** [(AXIOMFORGE ASI)](https://github.com/TaoishTechy/AxiomForge).
