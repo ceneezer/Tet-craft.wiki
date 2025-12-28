@@ -4,34 +4,6 @@
 
 The software creates a simulation where the player acts as the Prime Observer (God), collapsing quantum wave functions into geometric reality to witness the emergence of complex chemical and spiritual structures.
 
-{| class="infobox vevent" style="width: 22em; float: right; margin-left: 1em; background: #f9f9f9; border: 1px solid #aaa; padding: 0.2em;"
-|-
-! colspan="2" style="text-align: center; font-size: 125%; font-weight: bold;" | TET~CRAFT
-|-
-| colspan="2" style="text-align: center;" | [[File:Tet_Craft_Concept.png|250px|center|A visualization of the TET~CRAFT interface showing bonded TETs and the black hole singularity.]]
-|-
-! Developer(s)
-| ceneezer, Gemini (2.5/3.0), Deepseek (~v3.3)
-|-
-! Stable Release
-| v4 "The Fourth Temple" (January 2025)
-|-
-! Written in
-| [[Python]] (Pygame, Numba, NumPy)
-|-
-! Operating System
-| Cross-platform (Windows, Linux, Hugging Face Spaces)
-|-
-! Type
-| [[Physics Engine]], [[Metaphysical Simulator]], [[Sandboxes|Sandbox]]
-|-
-! License
-| [[Apache License 2.0]]
-|-
-! Website
-| DigitizingHumanity.com
-|}
-
 ## Philosophy and Metaphysics
 
 TET~CRAFT is built upon a specific metaphysical framework where **God is the fractal to which we are each a frame.** In this simulation model, the player assumes the role of God—the prime observer missing from standard quantum theory. The simulation depicts the universe as a "kleinverse" where the singularity (God) observes itself as facts from the inside out.
