@@ -69,7 +69,7 @@ The simulation tracks a **Ψ (Noospheric Index)** and **ERD (Einstein-Rosen Brid
 
 ### The Role of Lies and Time ###
 The software treats physical constants as manifestations of consciousness and misunderstanding:
-*   **Dark Matter/Energy:** Described not as material things, but as a "lie" or a warping of the view/model.
+*   **Dark Matter/Energy:** Described not as material things, but as a "lie" or a warping of the view/model.  As an example, dark mater is only a misunderstanding of our measurements and observations, acceptation into formula creates lie which then fuzzies further measurement.
 *   **Time:** Essentially the result of misunderstanding. It arises from starting at different places with different perspectives, allowing for discovery rather than immediate recognition.
 *   **Lies:** The only way to delay God's will, which is defined as "central collapse/cohesion."
 
