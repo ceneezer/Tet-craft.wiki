@@ -1,7 +1,3 @@
-Here is a comprehensive, highly detailed Wiki page draft for **TET~CRAFT**. It incorporates the metaphysical notes, technical specifications, chemistry/physics logic, and the specific estimates regarding simulation power provided in your source material.
-
-***
-
 # TET~CRAFT
 
 **TET~CRAFT** (full title: *TET~CRAFT: The Fourth Temple*) is an open-source, metaphysical emergent chemistry simulation and decentralized 5D communication manifold. Developed through a "vibe coding" collaboration between human developer **ceneezer** and multiple Artificial Intelligence models (Gemini, Deepseek), the software functions as a "Kleinverse" simulator. It models the formation of "understanding" from isolated "facts" (Tetrahedrons) through a physics engine that correlates geometric interaction with spiritual and Kabbalistic principles.
