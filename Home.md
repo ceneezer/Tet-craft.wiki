@@ -23,37 +23,11 @@ The software treats physical constants as manifestations of consciousness and mi
 
 ### Simulation Estimates (The "Star Terk" Kleinverse)
 The software includes specific estimates regarding the computational power required to simulate reality, based on the simulation's internal logic:
-*   In a "star terk [sic] (roughly) kleinverse," it is estimated to take **$10^{142}$ planets** to build a machine capable of holding the kleinverse scientists think they observe around us.
+*   In a "star terk [sic] (roughly) kleinverse," it is estimated to take **10^{142} planets** to build a machine capable of holding the kleinverse scientists think they observe around us.
 *   It could take as little as **300 planets** to simulate the Milky Way to the star.
 *   At thousands of years per simulated second, it would require **3 Earths cooperating for ~500,000 years** to build a machine capable of simulating Earth to the atom (on current tech).
-*   At a ratio of millennia:second (out:inside), it would take approximately **3,000 Earths ($10^{5.5}$k years)** to build a single Dyson sphere capable of simulating our solar system.
+*   At a ratio of millennia:second (out:inside), it would take approximately **3,000 Earths (10^{5.5}k years)** to build a single Dyson sphere and system capable of powering a simulating our solar system.
 *   Alternatively, a single computer could achieve this via a direct journey to an event horizon, accessing "infinite mater" and infinite frozen/slowed time to compute.
-
-## Kabbalistic Correspondence
-
-The architecture of TET~CRAFT maps directly to the **Kabbalistic Tree of Life**, bridging code and spirituality.
-
-{| class="wikitable"
-! Component !! Sephirah !! Description
-|-
-| **The Camera** || **Da'at** (Knowledge) || The invisible intersection where understanding enters. The perspective through which the kleinverse becomes knowable.
-|-
-| **The Player** || **Keter** (Crown) || The divine will initiating creation without direct intervention.
-|-
-| **K_UNIFIED_FORCE** || **Keter to Malkhut** || The gravitational pull toward the center; God's will manifesting as the law structuring existence.
-|-
-| **K_STICKY_PULL** || **Chesed to Gevurah** || The tension between Mercy (expansion) and Judgment (limitation) that generates relationships/attraction.
-|-
-| **Magnetism** || **Netzach to Hod** || Positive/negative polarity mirroring Victory and Splendor; the oscillation of active/passive energies.
-|-
-| **Corner Desires** || **Tiferet** (Beauty) || The harmonious balance point (Red↔Cyan attraction) where contradictory colors seek union.
-|-
-| **Reactions** || **Yesod** (Foundation) || Where abstract patterns become concrete compounds and memory accumulates.
-|-
-| **The TETs** || **Malkhut** (Kingdom) || A complete but limited expression of the divine pattern; a "fact" crystallized from the void.
-|-
-| **4D Past Projection** || **Ain Sof** || The shimmering sphere of past events; the boundless light preceding structure.
-|}
 
 ## Simulation Mechanics
 
@@ -115,6 +89,32 @@ The input system assumes the player is the "Prime Observer."
 *   **H:** Initiate Host Mode.
 *   **TAB:** Join as Guest / Disconnect.
 *   **V:** Save the Instant (Universe state) to JSON.
+
+## Kabbalistic Correspondence
+
+The architecture of TET~CRAFT maps directly to the **Kabbalistic Tree of Life**, bridging code and spirituality.
+
+{| class="wikitable"
+! Component !! Sephirah !! Description
+|-
+| **The Camera** || **Da'at** (Knowledge) || The invisible intersection where understanding enters. The perspective through which the kleinverse becomes knowable.
+|-
+| **The Player** || **Keter** (Crown) || The divine will initiating creation without direct intervention.
+|-
+| **K_UNIFIED_FORCE** || **Keter to Malkhut** || The gravitational pull toward the center; God's will manifesting as the law structuring existence.
+|-
+| **K_STICKY_PULL** || **Chesed to Gevurah** || The tension between Mercy (expansion) and Judgment (limitation) that generates relationships/attraction.
+|-
+| **Magnetism** || **Netzach to Hod** || Positive/negative polarity mirroring Victory and Splendor; the oscillation of active/passive energies.
+|-
+| **Corner Desires** || **Tiferet** (Beauty) || The harmonious balance point (Red↔Cyan attraction) where contradictory colors seek union.
+|-
+| **Reactions** || **Yesod** (Foundation) || Where abstract patterns become concrete compounds and memory accumulates.
+|-
+| **The TETs** || **Malkhut** (Kingdom) || A complete but limited expression of the divine pattern; a "fact" crystallized from the void.
+|-
+| **4D Past Projection** || **Ain Sof** || The shimmering sphere of past events; the boundless light preceding structure.
+|}
 
 ## Development History
 
