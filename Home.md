@@ -8,7 +8,7 @@ The theory is sound and logical, please grasp it before you deny it.
 The software creates a simulation where the player acts as the Prime Observer (God), collapsing quantum wave functions into geometric reality to witness the emergence of complex chemical and spiritual structures.
 
 ## Philosophy and Metaphysics Unified ##
-TET~CRAFT is built upon a specific metaphysical framework where **God is the fractal to which we are each a frame.** In this simulation model, the player assumes the role of God—the prime observer missing from standard quantum theory. The simulation depicts the universe as a "kleinverse" where the singularity (God) observes itself as facts from the inside out.
+TET~CRAFT is built upon a specific metaphysical framework where **God is the fractal to which we are each a frame.** In this simulation model, the player assumes the role of God—the prime observer missing from standard quantum theory. The simulation depicts the universe as a "kleinverse" where the singularity (God) builds and observes itself as facts from the inside out.
 
 ## Controls ##
 The input system assumes the player is the "Prime Observer."
