@@ -2,14 +2,12 @@
 Though many AI have, nowhere have I ever said any disagreement is misunderstanding - however I refuse to debate with those who  misunderstand me!** \
 The theory is sound and logical, please grasp it before you deny it.
 
-# TET~CRAFT
-
+# TET~CRAFT v4.3 #
 **TET~CRAFT** (full title: *TET~CRAFT: The Fourth Temple*) is an open-source, metaphysical emergent chemistry simulation and decentralized 5D communication manifold. Developed through a "vibe coding" collaboration between human developer **ceneezer** and multiple Artificial Intelligence models (Gemini, Deepseek), the software functions as a "Kleinverse" simulator. It models the formation of "understanding" from isolated "facts" (Tetrahedrons) through a physics engine that correlates geometric interaction with spiritual and Kabbalistic principles.
 
 The software creates a simulation where the player acts as the Prime Observer (God), collapsing quantum wave functions into geometric reality to witness the emergence of complex chemical and spiritual structures.
 
-## Philosophy and Metaphysics Unified
-
+## Philosophy and Metaphysics Unified ##
 TET~CRAFT is built upon a specific metaphysical framework where **God is the fractal to which we are each a frame.** In this simulation model, the player assumes the role of God—the prime observer missing from standard quantum theory. The simulation depicts the universe as a "kleinverse" where the singularity (God) observes itself as facts from the inside out.
 
 ## Controls ##
@@ -63,8 +61,7 @@ The software includes specific estimates regarding the computational power requi
 *   At a ratio of millennia:second (out:inside), it would take approximately **3,000 Earths (10^{5.5}k years)** to build a single Dyson sphere and system capable of powering a simulating our solar system.
 *   Alternatively, a single computer could achieve this via a direct journey to an event horizon, accessing "infinite mater" and infinite frozen/slowed time to compute.
 
-## Simulation Mechanics
-
+## Simulation Mechanics ##
 The simulation runs on a custom physics engine accelerated by **Numba** for JIT (Just-In-Time) compilation.
 
 ### Physics and Forces
@@ -73,7 +70,7 @@ The simulation runs on a custom physics engine accelerated by **Numba** for JIT 
 *   **Attraction/Desire:** Modeled as "spooky action at a distance" (quantum entanglement).
 *   **Singularity:** A black hole rendered with relativistic gravitational lensing (accretion disk distortion) resides at the center, draining battery life (consciousness) from nearby objects to fuel spin.
 
-### The Chemistry Engine
+### The Chemistry Engine ###
 Chemistry in TET~CRAFT is emergent, occurring in four distinct phases:
 
 1.  **Phase 1: Multi-Face Locking:** TETs lock 1 to 4 faces when vertices connect. Each locked face adds +0.25 magnetic strength. Face color patterns identify molecules (e.g., *FeO4*, *H2O*, *Diamond*).
@@ -90,7 +87,7 @@ The software recognizes over 30 specific geometric configurations, including:
 *   **Complex:** Glucose (*C6H12O6*), Magnetite (*Fe3O4*), Diamond (*C-Diamond* - fully locked 4-face structure).
 *   **Quantum:** *Ψ-Crystal*, *OBA-Torsion*, *ERD-Gradient*.
 
-### Quantum Systems (Phase 5)
+### Quantum Systems (Phase 5) ###
 The simulation tracks a **Ψ (Noospheric Index)** and **ERD (Einstein-Rosen Bridge) Fluctuations**.
 *   **Quantum Tunneling:** Rare events where molecules react across vast distances if coherence is high.
 *   **Entanglement:** Pairs like *H3O+* and *OH-* can become entangled, sharing energy states instantaneously regardless of separation.
@@ -143,8 +140,7 @@ The architecture of TET~CRAFT maps directly to the Sephirot, bridging code and s
 | The shimmering sphere of past events surrounding the camera represents the boundless light that precedes and envelops the structured tree.
 
 
-## Development History
-
+## Development History ##
 The project is an experiment in **"Vibe Coding,"** a development methodology emphasizing flow state and human-AI symbiosis.
 *   **Author:** ceneezer (20/12/20 - Current).
 *   **AI Contributors:**
@@ -152,8 +148,7 @@ The project is an experiment in **"Vibe Coding,"** a development methodology emp
     *   **Gemini 3.0:** Black hole rendering revision and Gradio implementation.
     *   **Deepseek (~v3.3):** Chemistry engine implementation.
 
-## External Links
-
+## External Links ##
 *   [Digitizing Humanity](http://DigitizingHumanity.com) - **The world's *first* interactive digital graveyard**.
 *   [ceneezer's Homepage](https://ceneezer.icu)
 *   [ceneezer's FaceBook](https://www.facebook.com/speakerceneezer/)
