@@ -79,7 +79,7 @@ The software treats physical constants as manifestations of consciousness and mi
 *   **Physics Acceleration:** Numba (`@njit`) for fastmath compilation of vector operations.
 *   **Spatial Indexing:** Scipy (`cKDTree`) for neighbor searching.
 *   **Rendering:** Pygame (Headless mode available for Hugging Face Spaces).
-*   **Visuals:** Includes a 4D past projection sphere and relativistic ray-marching for black hole visualization.
+*   **Visuals:** Includes a 5D past/future projection 4sphere and relativistic ray-marching for black hole visualization.
 
 ### Networking ###
 TET~CRAFT supports a decentralized "Host/Guest" architecture:
