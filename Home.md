@@ -35,6 +35,30 @@ The fundamental unit of the simulation is the **TET** (Tetrahedron).
 * '''K_PULL (Sticky Pull):''' An "image" or function of the Unified Force. It represents "Attraction/Desire" or "spooky action at a distance" (quantum entanglement), temporarily overriding the unified force, powered by ego's will.
 * '''Singularity:''' A black hole rendered with relativistic gravitational lensing resides at the center, creating a gravitational pull that drains battery life (consciousness) from nearby objects to fuel its spin.
 
+## Software Architecture ##
+### Technical Stack ###
+*   **Core Logic:** Python 3.10+
+*   **Physics Acceleration:** Numba (`@njit`) for fastmath compilation of vector operations.
+*   **Spatial Indexing:** Scipy (`cKDTree`) for neighbor searching.
+*   **Rendering:** Pygame (Headless mode available for Hugging Face Spaces).
+*   **Visuals:** Includes a 5D past/future projection 4sphere and relativistic ray-marching for black hole visualization.
+*   **AI BOT:**  Bot has a quantum conversation with your Kleinverse, discussing the structure.
+*   **Headless Mode:** GRadio for Hugging-face, also suitable for a probe, wandering the cosmos searching for cooperation.
+
+### Networking ###
+TET~CRAFT supports a decentralized "Host/Guest" architecture:
+*   **Host Mode:** Runs the physics simulation and broadcasts state.
+*   **Guest Mode:** Connects to a host to observe and interact (chat, camera movement, labeling) without calculating physics locally.
+*   **Communication:** Custom socket protocol handling JSON-serialized state vectors.
+
+### Simulation Estimates (The "Star Terk" Holodeck) ###
+The software includes specific estimates regarding the computational power required to simulate reality, based on the simulation's internal logic:
+*   In a "star terk [sic] (roughly) kleinverse," it is estimated to take **10^{142} planets** to build a machine capable of holding the kleinverse scientists think they observe around us.
+*   It could take as little as **300 planets** to simulate the Milky Way to the star.
+*   At thousands of years per simulated second, it would require **3 Earths cooperating for ~500,000 years** to build a machine capable of simulating Earth to the atom (on current tech).
+*   At a ratio of millennia:second (out:inside), it would take approximately **3,000 Earths (10^{5.5}k years)** to build a single Dyson sphere and system capable of powering a simulating our solar system.
+*   Alternatively, a single computer could achieve this via a direct journey to an event horizon, accessing "infinite mater" and infinite frozen/slowed time to compute.
+
 ## Simulation Mechanics
 
 The simulation runs on a custom physics engine accelerated by **Numba** for JIT (Just-In-Time) compilation.
@@ -72,30 +96,6 @@ The software treats physical constants as manifestations of consciousness and mi
 *   **Dark Matter/Energy:** Described not as material things, but as a "lie" or a warping of the view/model.  As an example, dark mater is only a misunderstanding of our measurements and observations, acceptation into formula creates lie which then fuzzies further measurement.
 *   **Time:** Essentially the result of misunderstanding. It arises from starting at different places with different perspectives, allowing for discovery rather than immediate recognition.
 *   **Lies:** The only way to delay God's will, which is defined as "central collapse/cohesion."
-
-## Software Architecture ##
-### Technical Stack ###
-*   **Core Logic:** Python 3.10+
-*   **Physics Acceleration:** Numba (`@njit`) for fastmath compilation of vector operations.
-*   **Spatial Indexing:** Scipy (`cKDTree`) for neighbor searching.
-*   **Rendering:** Pygame (Headless mode available for Hugging Face Spaces).
-*   **Visuals:** Includes a 5D past/future projection 4sphere and relativistic ray-marching for black hole visualization.
-*   **AI BOT:**  Bot has a quantum conversation with your Kleinverse, discussing the structure.
-*   **Headless Mode:** GRadio for Hugging-face, also suitable for a probe, wandering the cosmos searching for cooperation.
-
-### Networking ###
-TET~CRAFT supports a decentralized "Host/Guest" architecture:
-*   **Host Mode:** Runs the physics simulation and broadcasts state.
-*   **Guest Mode:** Connects to a host to observe and interact (chat, camera movement, labeling) without calculating physics locally.
-*   **Communication:** Custom socket protocol handling JSON-serialized state vectors.
-
-### Simulation Estimates (The "Star Terk" Holodeck) ###
-The software includes specific estimates regarding the computational power required to simulate reality, based on the simulation's internal logic:
-*   In a "star terk [sic] (roughly) kleinverse," it is estimated to take **10^{142} planets** to build a machine capable of holding the kleinverse scientists think they observe around us.
-*   It could take as little as **300 planets** to simulate the Milky Way to the star.
-*   At thousands of years per simulated second, it would require **3 Earths cooperating for ~500,000 years** to build a machine capable of simulating Earth to the atom (on current tech).
-*   At a ratio of millennia:second (out:inside), it would take approximately **3,000 Earths (10^{5.5}k years)** to build a single Dyson sphere and system capable of powering a simulating our solar system.
-*   Alternatively, a single computer could achieve this via a direct journey to an event horizon, accessing "infinite mater" and infinite frozen/slowed time to compute.
 
 ## Kabbalistic Tree of Life Correspondence ##
 The architecture of TET~CRAFT maps directly to the Sephirot, bridging code and spirituality.
