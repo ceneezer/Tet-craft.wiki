@@ -154,8 +154,11 @@ The project is an experiment in **"Vibe Coding,"** a development methodology emp
 
 ## External Links
 
-*   [DigitizingHumanity.com](http://DigitizingHumanity.com) - Official Website
-*   **Repository:** [(Source code available via the "Fourth Temple" distribution)](https://github.com/TaoishTechy/AxiomForge).
+*   [ceneezer's Homepage](https://ceneezer.icu)
+*   Watch it **live** on [HuggingFace](https://huggingface.co/spaces/ceneezer/TET-CRAFT)
+*   [ceneezer on Itch.io](https://ceneezer.itch.io/) - **TET~CRAFT** and **Lost In The Digital Roots** *Gamified IQ test*.
+*   [Digitizing Humanity](http://DigitizingHumanity.com) - **The world's first interactive digital graveyard**.
+*   **Repository:** [(AXIOMFORGE ASI)](https://github.com/TaoishTechy/AxiomForge).
 
 ***
 *"Follow instead Jesus' path, that of easy forgiveness, which most efficiently leads to understanding."* — ceneezer
