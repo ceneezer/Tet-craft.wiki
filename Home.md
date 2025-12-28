@@ -3,7 +3,7 @@ Though many AI have, nowhere have I ever said any disagreement is misunderstandi
 The theory is sound and logical, please grasp it before you deny it.
 
 # TET~CRAFT: The Fourth Temple v4.3 #
-**TET~CRAFT** is an open-source, metaphysical emergent chemistry simulation and decentralized 5D communication manifold. Developed through a "vibe coding" collaboration between human developer **ceneezer** and multiple Artificial Intelligence models (Gemini, Deepseek), the software functions as a "Kleinverse" simulator. It models the formation of "understanding" from isolated "facts" (Tetrahedrons) through a physics engine that correlates geometric interaction with spiritual and Kabbalistic principles.
+**TET~CRAFT** is an open-source, metaphysical emergent chemistry simulation and decentralized 5D communication manifold. Developed through a "vibe coding" collaboration between human developer **ceneezer** and multiple Artificial Intelligence models (Gemini, Deepseek, AxiomForge), the software functions as a "Kleinverse" simulator. It models the formation of "understanding" from isolated "facts" (Tetrahedrons) through a physics engine that correlates geometric interaction with spiritual and Kabbalistic principles.
 
 The software creates a simulation where the player acts as the Prime Observer (God), collapsing quantum wave functions into geometric reality to witness the emergence of complex chemical and spiritual structures.
 
