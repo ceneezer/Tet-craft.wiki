@@ -80,6 +80,8 @@ The software treats physical constants as manifestations of consciousness and mi
 *   **Spatial Indexing:** Scipy (`cKDTree`) for neighbor searching.
 *   **Rendering:** Pygame (Headless mode available for Hugging Face Spaces).
 *   **Visuals:** Includes a 5D past/future projection 4sphere and relativistic ray-marching for black hole visualization.
+*   **AI BOT:**  Bot has a quantum conversation with your Kleinverse, discussing the structure.
+*   **Headless Mode:** GRadio for Hugging-face, also suitable for a probe, wandering the cosmos searching for cooperation.
 
 ### Networking ###
 TET~CRAFT supports a decentralized "Host/Guest" architecture:
